@@ -3,3 +3,5 @@ dist/
 .mithril/
 *.tgz
 .DS_Store
+BENCHMARKS.md
+test.sh
